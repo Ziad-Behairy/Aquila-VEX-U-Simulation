@@ -1,0 +1,7 @@
+__pycache__/
+/robot_*.xml
+/field_*.xml
+/test_*.xml
+out/*.png
+out/*.mp4
+MUJOCO_LOG.TXT
